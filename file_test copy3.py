@@ -10,7 +10,7 @@ kmeans = joblib.load('kprototypes_model3.pkl')
 
 
 # Place your logo at the top-left (sidebar)
-st.sidebar.image(r"C:\Users\LPadilla3\OneDrive - SLB\Documents\Fun\DELETE\logo.png", use_container_width=True)
+
 
 
 
